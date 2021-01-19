@@ -41,3 +41,8 @@ The evaluation metric was set to logloss, and the parameters were chosen using c
 | nround | 270 | 
 
 
+### XGBoost
+
+Final solution was an average of the bagged Neural Network and bagged XGBoost predictions, improving the logloss score significantly.
+
+
